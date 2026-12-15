@@ -1,6 +1,6 @@
 services:
   chirpstack:
-    image: chirpstack/chirpstack:4.14.1
+    image: chirpstack/chirpstack:4.19.2
     command: -c /etc/chirpstack
     restart: unless-stopped
     volumes:

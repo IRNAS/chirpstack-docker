@@ -54,7 +54,7 @@
         #
         # Note: an increase of this value will decrease the performance.
         # For more information: https://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels
-        qos=0
+        qos=1
 
         # Clean session
         #
@@ -170,7 +170,7 @@
     rx_window=0
 
     # RX1 delay (1 - 15 seconds).
-    rx1_delay=1
+    rx1_delay=2
 
     # RX1 data-rate offset
     rx1_dr_offset=0
@@ -244,7 +244,7 @@
     [regions.network.class_b]
 
       # Ping-slot data-rate. 
-      ping_slot_dr=8
+      ping_slot_dr=9
 
       # Ping-slot frequency (Hz)
       #

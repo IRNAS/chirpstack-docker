@@ -99,7 +99,7 @@
   # This defines the minimum margin between scheduling multiple multicast downlinks
   # (within the same multicast-group). This value must be equal or greater than the
   # scheduler interval.
-  multicast_class_c_margin="1s"
+  multicast_class_c_margin="2s"
 
   # Multicast Class-B margin.
   #
