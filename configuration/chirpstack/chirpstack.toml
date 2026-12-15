@@ -125,9 +125,22 @@
 
 
 [integration]
-  enabled=["mqtt"]
+  enabled=["mqtt", "kafka"]
 
   [integration.mqtt]
     server="tcp://$MQTT_BROKER_HOST:1883/"
     #json=true
     qos=1
+
+  [integration.kafka]
+    # $KAFKA_BROKER_HOST is set in docker-compose.yml.
+    brokers=["$KAFKA_BROKER_HOST:9092"]
+    tls=false
+
+    # All events go to this one topic. The event type (up, join, ack, txack, ...)
+    # is in the message key and in the "event" header.
+    topic="chirpstack"
+    event_key="application.{{application_id}}.device.{{dev_eui}}.event.{{event}}"
+
+    # JSON instead of Protobuf.
+    json=true
